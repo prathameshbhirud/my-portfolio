@@ -270,17 +270,18 @@
          <section class="contact" id="contact">
             <h2 class="heading">Contact <span>Me!</span></h2>
 
-            <form action="mailto:prathameshbhirud.dev@gmail.com">
+            <form action="mailto:prathameshbhirud.dev@gmail.com" id="contact-form">
                 <div class="input-box">
-                    <input type="text" placeholder="Full Name">
-                    <input type="email" placeholder="Email Address">
+                    <input type="text" name="name" placeholder="Full Name" aria-label="Full Name" autocomplete="name" required>
+                    <input type="email" name="email" placeholder="Email Address" aria-label="Email Address" autocomplete="email" required>
                 </div>
                 <div class="input-box">
-                    <input type="number" placeholder="Mobile Number">
-                    <input type="text" placeholder="Email Subject">
+                    <input type="tel" name="phone" placeholder="Mobile Number" aria-label="Mobile Number" autocomplete="tel">
+                    <input type="text" name="subject" placeholder="Email Subject" aria-label="Email Subject" required>
                 </div>
-                <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+                <textarea name="body" cols="30" rows="10" placeholder="Your Message" aria-label="Your Message" required></textarea>
                 <input type="submit" class="btn" value="Send Message">
+                <p class="form-status" role="status"></p>
             </form>
          </section>
 

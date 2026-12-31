@@ -38,6 +38,34 @@ window.onscroll = () => {
     navbar.classList.remove('active');
 };
 
+/*=========================Contact Form====================*/
+// There is no server, so the form opens the visitor's email app with every field filled in.
+const contactForm = document.querySelector('#contact-form');
+
+contactForm.addEventListener('submit', event => {
+    event.preventDefault();
+
+    const data = new FormData(contactForm);
+    const field = name => data.get(name).trim();
+
+    const details = ['Name: ' + field('name'), 'Email: ' + field('email')];
+    if (field('phone')) {
+        details.push('Mobile: ' + field('phone'));
+    }
+
+    // Email links need CRLF line breaks, and spaces as %20 rather than +
+    const body = (details.join('\n') + '\n\n' + field('body')).replace(/\r?\n/g, '\r\n');
+    const address = contactForm.getAttribute('action');
+
+    window.location.href = address
+        + '?subject=' + encodeURIComponent(field('subject'))
+        + '&body=' + encodeURIComponent(body);
+
+    contactForm.querySelector('.form-status').textContent =
+        'Your email app should open with the message ready. Press send there to finish. '
+        + 'If nothing opens, write to ' + address.replace('mailto:', '') + '.';
+});
+
 /*=========================Scroll NaRevealvbar====================*/
 ScrollReveal({
     // reset: true,
