@@ -7,6 +7,14 @@ menuIcon.onclick = () => {
     navbar.classList.toggle('active');
 };
 
+// Close the menu on any link click, even when the page is already at that section and does not scroll
+navbar.addEventListener('click', event => {
+    if (event.target.closest('a')) {
+        menuIcon.classList.remove('bx-x');
+        navbar.classList.remove('active');
+    }
+});
+
 
 
 /*=========================Scroll Sections Active Link====================*/
@@ -16,7 +24,7 @@ let navLinks = document.querySelectorAll('header nav a');
 
 window.onscroll = () => {
     sections.forEach(sec => {
-        let top = window.screenY;
+        let top = window.scrollY;
         let offset = sec.offsetTop - 150;
         let height = sec.offsetHeight;
         let id = sec.getAttribute('id');
@@ -29,9 +37,15 @@ window.onscroll = () => {
         };
     });
 
+    // The last section can be too short to scroll up to the header, so highlight it at the page bottom
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        navLinks.forEach(link => link.classList.remove('active'));
+        navLinks[navLinks.length - 1].classList.add('active');
+    }
+
     /*=========================Sticky Navbar====================*/
     let header = document.querySelector('header');
-    header.classList.toggle('sticky', window.screenY > 100);
+    header.classList.toggle('sticky', window.scrollY > 100);
 
     /*=========================remove toggle icon and navbar when click navbar link(scroll)====================*/
     menuIcon.classList.remove('bx-x');
