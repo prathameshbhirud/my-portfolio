@@ -26,6 +26,8 @@ html {
 body {
     background: var(--bg-color);
     color: var(--text-color);
+    /* keeps off-screen reveal animations from widening the page on touch devices */
+    overflow-x: clip;
 }
 
 section {
@@ -167,6 +169,10 @@ span {
 }
 
 .about-img {
+    width: 35vw;
+}
+
+.about-img img {
     width: 35vw;
 }
 
@@ -381,7 +387,7 @@ span {
 }
 
 /* BREAKPOINTs */
-@media (max-wdith: 991px) {
+@media (max-width: 991px) {
     .header {
         padding: 2rem 3%;
     }
@@ -451,6 +457,10 @@ span {
 
     .about {
         flex-direction: column-reverse;
+    }
+
+    .about-img {
+        width: auto;
     }
 
     .about img {
