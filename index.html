@@ -32,7 +32,7 @@
      <!-- home section design -->
       <section class="home" id="home">
         <div class="home-content">
-            <h3>Hello, its me</h3>
+            <h3>Hello, it's me</h3>
             <h1>Prathamesh Bhirud</h1>
             <h3>I am a <span class="multiple-text"></span></h3>
             <p>
@@ -87,7 +87,7 @@
 
       <!-- services section design -->
         <section class="services" id="services">
-            <h2 class="heading">Our <span>Services</span></h2>
+            <h2 class="heading">My <span>Services</span></h2>
             <div class="services-container">
                 <div class="services-box">
                     <i class='bx bx-server' ></i>
@@ -135,134 +135,191 @@
 
         <!-- portfolio section design -->
          <section class="portfolio" id="portfolio">
-            <h2 class="heading">Latest <SPan>Projects</SPan></h2>
-            <div class="portfolio-container">
-                <div class="portfolio-box">
+            <h2 class="heading">Featured <span>Projects</span></h2>
+            <div class="featured-container">
+                <article class="project-card">
+                    <div class="project-title">
+                        <i class='bx bx-file-find'></i>
+                        <div>
+                            <h3>Tender Analyzer</h3>
+                            <p class="project-tagline">AI-powered tender analysis · In active development</p>
+                        </div>
+                    </div>
+                    <p>Helps organizations work through long government and private tender documents faster. Upload a tender PDF and get an AI-generated summary from a language model running locally.</p>
+                    <ul class="project-points">
+                        <li>Extracts PDF text page by page and splits it into chunks for the model</li>
+                        <li>Pulls chosen fields out of tender text on request</li>
+                        <li>Clean Architecture, with the API, domain, infrastructure and AI layers kept separate</li>
+                    </ul>
+                    <ul class="project-tech">
+                        <li>.NET 10</li>
+                        <li>ASP.NET Core</li>
+                        <li>PostgreSQL</li>
+                        <li>EF Core</li>
+                        <li>Ollama</li>
+                    </ul>
+                    <a href="https://github.com/prathameshbhirud/Tender-Analyzer" class="btn" target="_blank" rel="noopener" aria-label="View Tender Analyzer on GitHub"><i class='bx bxl-github'></i> View on GitHub</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-title">
+                        <i class='bx bx-shield-quarter'></i>
+                        <div>
+                            <h3>ClauseAI</h3>
+                            <p class="project-tagline">Insurance policy intelligence with RAG</p>
+                        </div>
+                    </div>
+                    <p>Ask plain-language questions about an insurance policy, such as waiting periods, exclusions, co-pay or room rent limits, and get answers that cite the uploaded document.</p>
+                    <ul class="project-points">
+                        <li>Combines vector and keyword search to find the relevant clauses</li>
+                        <li>Clickable citations that open the source in a PDF preview</li>
+                        <li>OCR fallback for scanned policies, plus saved conversation history</li>
+                    </ul>
+                    <ul class="project-tech">
+                        <li>Angular</li>
+                        <li>.NET 10</li>
+                        <li>PostgreSQL + pgvector</li>
+                        <li>Ollama</li>
+                        <li>Tesseract OCR</li>
+                    </ul>
+                    <a href="https://github.com/prathameshbhirud/ClauseAI" class="btn" target="_blank" rel="noopener" aria-label="View ClauseAI on GitHub"><i class='bx bxl-github'></i> View on GitHub</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-title">
+                        <i class='bx bx-search-alt'></i>
+                        <div>
+                            <h3>Startup Due Diligence</h3>
+                            <p class="project-tagline">Multi-agent startup analysis</p>
+                        </div>
+                    </div>
+                    <p>Takes a startup from research to an investment recommendation, using a team of specialized AI agents that run on a local language model.</p>
+                    <ul class="project-points">
+                        <li>11 agents across research, analysis and synthesis stages</li>
+                        <li>Runs agents in parallel, and holds back those that need earlier results</li>
+                        <li>Carries on with partial results when an agent fails</li>
+                    </ul>
+                    <ul class="project-tech">
+                        <li>Python</li>
+                        <li>LangGraph</li>
+                        <li>AsyncIO</li>
+                        <li>Pydantic</li>
+                        <li>Ollama (Llama 3.2)</li>
+                    </ul>
+                    <a href="https://github.com/prathameshbhirud/Startup-Due-Diligence" class="btn" target="_blank" rel="noopener" aria-label="View Startup Due Diligence on GitHub"><i class='bx bxl-github'></i> View on GitHub</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-title">
+                        <i class='bx bx-line-chart'></i>
+                        <div>
+                            <h3>AI Trading Copilot</h3>
+                            <p class="project-tagline">Multi-agent stock research API</p>
+                        </div>
+                    </div>
+                    <p>Brings five views of a stock together into one weighted score, a verdict and a research report, along with a trade plan.</p>
+                    <ul class="project-points">
+                        <li>Separate agents for technical, financial, valuation, earnings and risk analysis</li>
+                        <li>Technical indicators including RSI, MACD and moving averages</li>
+                        <li>Trade plan with entry, stop-loss, targets and position size</li>
+                    </ul>
+                    <ul class="project-tech">
+                        <li>.NET 10</li>
+                        <li>ASP.NET Core</li>
+                        <li>Minimal APIs</li>
+                        <li>Swagger</li>
+                    </ul>
+                    <a href="https://github.com/prathameshbhirud/AITradingCopilot" class="btn" target="_blank" rel="noopener" aria-label="View AI Trading Copilot on GitHub"><i class='bx bxl-github'></i> View on GitHub</a>
+                </article>
+            </div>
+
+            <h2 class="heading">Professional <span>Work</span></h2>
+            <div class="work-container">
+                <article class="project-card">
                     <img src="images/portfolio1.jpg" alt="">
-                    <div class="portfolio-layer">
-                        <h4>Special Programs Management (SPM) Platform</h4>
-                        <p>
-                            Role: Full Stack Lead / Architect
+                    <h3>Special Programs Management (SPM) Platform</h3>
+                    <p class="project-tagline">Full Stack Lead / Architect</p>
+                    <p>Led development of a large-scale special education case management platform used to manage complex workflows and reporting.</p>
+                    <ul class="project-points">
+                        <li>Led a team of 30+ engineers</li>
+                        <li>Reduced report generation time by 55%</li>
+                        <li>Built a real-time PDF translation system that cut costs by 68%</li>
+                        <li>Implemented event-driven architecture for scalability</li>
+                    </ul>
+                    <p>Improved system responsiveness and reduced operational costs significantly.</p>
+                    <ul class="project-tech">
+                        <li>.NET 8</li>
+                        <li>Angular 15</li>
+                        <li>Azure</li>
+                        <li>Microservices</li>
+                    </ul>
+                </article>
 
-                            Description:
-                            Led development of a large-scale special education case management platform used to manage complex workflows and reporting.
-
-                            Tech Stack:
-                            .NET 8, Angular 15, Azure, Microservices
-
-                            Key Achievements:
-                            • Led a team of 30+ engineers
-                            • Reduced report generation time by 55%
-                            • Built real-time PDF translation system (saved 68% cost)
-                            • Implemented event-driven architecture for scalability
-
-                            Impact:
-                            Improved system responsiveness and reduced operational costs significantly.
-                        </p>
-                        <a href="#"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-
-                <div class="portfolio-box">
+                <article class="project-card">
                     <img src="images/portfolio2.jpg" alt="">
-                    <div class="portfolio-layer">
-                        <h4>Advisory Supervision Platform</h4>
-                        <p>
-                            Role: Tech Lead
+                    <h3>Advisory Supervision Platform</h3>
+                    <p class="project-tagline">Tech Lead</p>
+                    <p>Built a scalable microservices platform supporting financial advisors and compliance systems.</p>
+                    <ul class="project-points">
+                        <li>Designed the microservices architecture</li>
+                        <li>Improved performance using gRPC communication</li>
+                        <li>Enabled zero-downtime deployment using feature flags</li>
+                    </ul>
+                    <p>Enhanced system scalability and reduced incident response time.</p>
+                    <ul class="project-tech">
+                        <li>.NET Core</li>
+                        <li>CQRS</li>
+                        <li>gRPC</li>
+                        <li>Docker</li>
+                        <li>Angular</li>
+                    </ul>
+                </article>
 
-                            Description:
-                            Built scalable microservices platform supporting financial advisors and compliance systems.
-
-                            Tech Stack:
-                            .NET Core, CQRS, gRPC, Docker, Angular
-
-                            Key Achements:
-                            • Designed microservices architecture
-                            • Improved performance using gRPC communication
-                            • Enabled zero-downtime deployment using feature flags
-
-                            Impact:
-                            Enhanced system scalability and reduced incident response time.
-                        </p>
-                        <a href="#"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-
-                <div class="portfolio-box">
+                <article class="project-card">
                     <img src="images/portfolio3.jpg" alt="">
-                    <div class="portfolio-layer">
-                        <h4>Risk Analytics Platform</h4>
-                        <p>
-                            Role: Full Stack Developer
+                    <h3>Risk Analytics Platform</h3>
+                    <p class="project-tagline">Full Stack Developer</p>
+                    <p>Developed an analytics platform integrating Power BI dashboards and backend APIs.</p>
+                    <ul class="project-points">
+                        <li>Embedded Power BI without per-user licensing</li>
+                        <li>Automated analytical model execution</li>
+                        <li>Delivered actionable risk insights</li>
+                    </ul>
+                    <p>Improved decision-making with real-time analytics.</p>
+                    <ul class="project-tech">
+                        <li>Angular</li>
+                        <li>.NET</li>
+                        <li>SQL</li>
+                        <li>Power BI</li>
+                    </ul>
+                </article>
 
-                            Description:
-                            Developed analytics platform integrating Power BI dashboards and backend APIs.
-
-                            Tech Stack:
-                            Angular, .NET, SQL, Power BI
-
-                            Key Achements:
-                            • Embedded Power BI without per-user licensing
-                            • Automated analytical model execution
-                            • Delivered actionable risk insights
-
-                            Impact:
-                            Improved decision-making with real-time analytics.
-                        </p>
-                        <a href="#"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-
-                <div class="portfolio-box">
+                <article class="project-card">
                     <img src="images/portfolio4.jpg" alt="">
-                    <div class="portfolio-layer">
-                        <h4>AI-Based PDF Translation System</h4>
-                        <p>
-                            Role: Developer / Innovator
+                    <h3>AI-Based PDF Translation System</h3>
+                    <p class="project-tagline">Developer / Innovator</p>
+                    <p>Built an AI-powered document translation system to reduce dependency on third-party services.</p>
+                    <ul class="project-points">
+                        <li>Reduced translation costs by 68%</li>
+                        <li>Automated the document processing workflow</li>
+                    </ul>
+                    <p>Saved significant operational cost and improved processing speed.</p>
+                    <ul class="project-tech">
+                        <li>AI APIs</li>
+                        <li>.NET</li>
+                        <li>Azure</li>
+                    </ul>
+                </article>
 
-                            Description:
-                            Built an AI-powered document translation system to reduce dependency on third-party services.
-
-                            Tech Stack:
-                            AI APIs, .NET, Azure
-
-                            Key Achievements:
-                            • Reduced translation costs by 68%
-                            • Automated document processing workflow
-
-                            Impact:
-                            Saved significant operational cost and improved processing speed.
-                        </p>
-                        <a href="#"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-
-                <div class="portfolio-box">
+                <article class="project-card">
                     <img src="images/portfolio5.jpg" alt="">
-                    <div class="portfolio-layer">
-                        <h4>DevExpress Dynamic Reporting Framework</h4>
-                        <p>
-                            Description:
-                            Created a dynamic reporting framework that auto-generates reports using structured configurations.
-
-                            Impact:
-                            • Reduced development effort
-                            • Improved reporting efficiency by 55%
-                        </p>
-                        <a href="#"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-
-                <!-- 
-                <div class="portfolio-box">
-                    <img src="images/portfolio6.jpg" alt="">
-                    <div class="portfolio-layer">
-                        <h4>Web Design</h4>
-                        <p> Lorem ipsum....</p>
-                        <a href="#"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-                -->
+                    <h3>DevExpress Dynamic Reporting Framework</h3>
+                    <p>Created a dynamic reporting framework that auto-generates reports using structured configurations.</p>
+                    <ul class="project-points">
+                        <li>Reduced development effort</li>
+                        <li>Improved reporting efficiency by 55%</li>
+                    </ul>
+                </article>
             </div>
          </section>
 
